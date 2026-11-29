@@ -75,8 +75,15 @@ Device changes:
 - UPDATE sources
 - UPDATE device blobs to COS 11 F.16 ( PKX110_17.0.0.104 )
 
-16.10.26
+27.11.26
 ==============================
 - UPDATE sources
 - Fix Fast-speed video recording
 - Drop firmware include
+
+29.11.26
+==============================
+- UPDATE sources
+- Fix auto brightness
+- Add DolbyAtmos
+- UPDATE blobs PKX110_17.0.1.201
